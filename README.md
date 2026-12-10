@@ -1,201 +1,297 @@
-<!-- ========================================================= -->
+\<!-- ======================================================= -->
 
-<!--                    PREMIUM GITHUB README                  -->
+\<!--              SAMARESH DEBNATH | GITHUB                  -->
 
-<!-- ========================================================= -->
+\<!-- ======================================================= -->
 
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0f0c29,50:302b63,100:24243e&text=Samaresh%20Debnath&fontSize=55&fontColor=00F7FF&fontAlignY=38&animation=fadeIn&desc=🚀%20Full%20Stack%20Developer%20%20|%20%20🔐%20Cybersecurity%20Enthusiast&descAlignY=58&descSize=20"/> </p>
-<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=30&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=950&height=100&lines=⚡+Secure+.+Build+.+Innovate;💻+Full+Stack+Developer;🔐+Ethical+Hacking+%26+Cybersecurity;☁️+Cloud+%7C+DevOps+%7C+Networking;🚀+Building+The+Future+With+Code"/> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/> </p> 
-<!-- ====================================================== --> <!-- TERMINAL ANIMATION --> <!-- ====================================================== -->
-<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2000&pause=800&color=00FFAA&center=true&vCenter=true&width=850&lines=%24+Initializing+Secure+Systems...;%24+Loading+Cybersecurity+Modules...;%24+Connecting+To+Cloud+Infrastructure...;%24+Deploying+Applications...;%24+Access+Granted+✅"/> </p>
+\<div align="center">
 
----
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,45:0F172A,100:164E63&text=SAMARESH%20DEBNATH&fontSize=48&fontColor=67E8F9&fontAlignY=38&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER%20%7C%20CYBERSECURITY%20ENTHUSIAST&descSize=15&descColor=CBD5E1&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&height=260\&color=0:020617,45:0F172A,100:164E63\&text=SAMARESH%20DEBNATH\&fontSize=48\&fontColor=67E8F9\&fontAlignY=38\&animation=fadeIn\&desc=FULL%20STACK%20DEVELOPER%20%7C%20CYBERSECURITY%20ENTHUSIAST\&descSize=15\&descColor=CBD5E1\&descAlignY=58)" width="100%"/>
 
-# 👨‍💻 About Me
+\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Building+Secure+%26+Scalable+Applications;Full+Stack+Development+%7C+System+Architecture;Cybersecurity+%7C+Ethical+Hacking;Cloud+Infrastructure+%7C+DevOps;Turning+Ideas+Into+Real+World+Solutions](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2500\&pause=900\&color=22D3EE\&center=true\&vCenter=true\&width=850\&lines=Building+Secure+%26+Scalable+Applications;Full+Stack+Development+%7C+System+Architecture;Cybersecurity+%7C+Ethical+Hacking;Cloud+Infrastructure+%7C+DevOps;Turning+Ideas+Into+Real+World+Solutions)" />
 
-```bash
-> Name: Samaresh Debnath
-> Role: Full Stack Developer
-> Passion: Cybersecurity & Ethical Hacking
-> Focus: Secure & Scalable Systems
-> Status: Learning • Building • Innovating
-```
+\<br/>
 
-💻 Passionate about building scalable web applications and secure infrastructures.
+\<a href="[https://github.com/Samar2442](https://github.com/Samar2442)">
+\<img src="[https://img.shields.io/badge/GitHub-Samar2442-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Samar2442-0F172A?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://linkedin.com/in/samaresh-debnath](https://linkedin.com/in/samaresh-debnath)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:samareshdebnath2442\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
 
-🔐 Exploring cybersecurity, ethical hacking, networking, and cloud technologies.
+\<br/>\<br/>
 
-🚀 Always learning new technologies and building impactful projects.
+\<img src="[https://komarev.com/ghpvc/?username=Samar2442&label=PROFILE%20VIEWS&color=0891B2&style=flat-square](https://komarev.com/ghpvc/?username=Samar2442\&label=PROFILE%20VIEWS\&color=0891B2\&style=flat-square)"/>
 
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/in/samaresh-debnath">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/iam_samaresh_debnath">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://x.com/samaresh72733">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-<a href="mailto:samareshdebnath2442@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://discord.gg/1292011730439897098">
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
-</p>
+\</div>
 
 ---
 
-# ⚡ Tech Stack
+## `01` — About Me
 
-## 👨‍💻 Languages
+\<img align="right" width="280" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Samar2442&layout=donut&theme=tokyonight&hide_border=true&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=Samar2442\&layout=donut\&theme=tokyonight\&hide_border=true\&langs_count=6)"/>
 
-<p align="center">
+### Hey, I'm Samaresh! 👋
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,php,bash"/>
+I'm a **BE Information Technology student (2028)** passionate about engineering modern applications and exploring the intersection of software development and cybersecurity.
 
-</p>
+- 💻 Full Stack Developer
+- 🔐 Cybersecurity & Ethical Hacking Enthusiast
+- 🌐 Interested in scalable backend architecture
+- ☁️ Exploring Cloud Computing and DevOps
+- 🤖 Exploring AI/ML and intelligent systems
+- 🚀 Building practical solutions to real-world problems
 
----
+**My approach:** Build intelligently. Secure everything. Innovate continuously.
 
-## 🌐 Frontend & Backend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,nodejs,express,nextjs,react"/>
-
-</p>
-
----
-
-## 🗄️ Databases
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql"/>
-
-</p>
+\<br clear="right"/>
 
 ---
 
-## ☁️ Cloud & DevOps
+## `02` — Technical Expertise
 
-<p align="center">
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,firebase,linux,git,github"/>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,php,bash&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,php,bash\&theme=dark)"/>
+\</p>
 
-</p>
+### Frontend Development
 
----
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,vite&theme=dark](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,vite\&theme=dark)"/>
+\</p>
 
-# 🔐 Cybersecurity Arsenal
+### Backend Development
 
-<p align="center">
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel\&theme=dark)"/>
+\</p>
 
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+### Databases & Storage
 
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase\&theme=dark)"/>
+\</p>
 
-<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge"/>
+### Cloud, DevOps & Tools
 
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp"/>
-
-<img src="https://img.shields.io/badge/SQLMap-red?style=for-the-badge"/>
-
-</p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Samar2442&show_icons=true&theme=tokyonight&hide_border=true" width="32%"/>
-
-<img src="https://streak-stats.demolab.com?user=Samar2442&theme=tokyonight&hide_border=true" width="32%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samar2442&layout=compact&theme=tokyonight&hide_border=true" width="32%"/>
-
-</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git,github,vscode,postman\&theme=dark)"/>
+\</p>
 
 ---
 
-# 📈 Contribution Graph
+## `03` — Cybersecurity Arsenal
 
-<p align="center">
+\<p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Samar2442&theme=tokyo-night&hide_border=true&area=true"/>
+\<img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Nmap-1E293B?style=for-the-badge](https://img.shields.io/badge/Nmap-1E293B?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Metasploit-1E293B?style=for-the-badge](https://img.shields.io/badge/Metasploit-1E293B?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/OWASP-000000?style=for-the-badge\&logo=owasp\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQLMap-991B1B?style=for-the-badge](https://img.shields.io/badge/SQLMap-991B1B?style=for-the-badge)"/>
 
-</p>
+\</p>
 
----
+**Areas of Interest**
 
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Samar2442/Samar2442/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
-
-</p>
-
----
-
-# 🚀 Current Focus
-
-```bash
-[] Full Stack Development
-[] Cybersecurity & Ethical Hacking
-[] Cloud Infrastructure
-[] Networking & DevOps
-[] Open Source Contributions
-```
+- Network Security & Network Analysis
+- Web Application Security
+- Vulnerability Assessment
+- Penetration Testing
+- Linux Administration
+- Secure Coding Practices
 
 ---
 
-# 💡 Philosophy
+## `04` — Featured Projects
 
-```cpp
-while(alive) {
-    learn();
-    build();
-    secure();
-    innovate();
-}
-```
+\<table> \<tr> \<td width="50%" valign="top">
 
-# ✨ Random Dev Quote
+### 🛡️ NetGuardian
 
-<p align="center">
+**Enterprise Network Security & Operations Platform**
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+A network monitoring and security management platform designed around Cisco network operations.
 
-</p>
+**Highlights**
+
+- Role-based authentication
+- Network device monitoring architecture
+- VLAN and endpoint management
+- Security event management
+- Automated remediation workflows
+
+**Stack:** Python · React · JWT · Networking
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🔍 INVESTRA
+
+**AI-Powered Criminal Network Analysis**
+
+An intelligent investigation platform focused on identifying relationships and patterns within criminal networks.
+
+**Highlights**
+
+- AI-powered entity extraction
+- Relationship analysis
+- Graph-based investigation
+- Vector database integration
+- Intelligent information retrieval
+
+**Stack:** FastAPI · React · PostgreSQL · pgvector · Docker
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### ⚙️ TRACEFORGE / JOCKEY
+
+**Developer Tooling & Runtime Engineering**
+
+A developer-focused engineering project combining Rust-based backend systems with a modern web interface.
+
+**Highlights**
+
+- Rust-based runtime and API
+- Interactive developer interface
+- Code editing environment
+- Modern frontend architecture
+
+**Stack:** Rust · React · TypeScript · Vite
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🌌 SaturnX Technology
+
+**Modern Corporate Technology Platform**
+
+A modern corporate website focused on immersive digital experiences and interactive interfaces.
+
+**Highlights**
+
+- 3D interactive experiences
+- Smooth GSAP animations
+- Responsive architecture
+- Modern UI/UX
+- Deployment automation
+
+**Stack:** React · TypeScript · Three.js · GSAP
+
+\</td>
+\</tr>
+\</table>
+
+\<div align="center">
+
+\<a href="[https://github.com/Samar2442?tab=repositories](https://github.com/Samar2442?tab=repositories)">
+\<img src="[https://img.shields.io/badge/Explore_All_Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_All_Repositories-0891B2?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</div>
 
 ---
 
-<p align="center">
+## `05` — GitHub Performance
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:7F00FF&height=120&section=footer"/>
+\<div align="center">
 
-</p>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Samar2442&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github&custom_title=GitHub%20Statistics](https://github-readme-stats.vercel.app/api?username=Samar2442\&show_icons=true\&include_all_commits=true\&hide_border=true\&theme=tokyonight\&rank_icon=github\&custom_title=GitHub%20Statistics)"/>
 
-<!-- ========================================================= -->
+\<img width="49%" src="[https://streak-stats.demolab.com?user=Samar2442&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Samar2442\&theme=tokyonight\&hide_border=true)"/>
 
-<!--                     END OF README                         -->
+\<br/>\<br/>
 
-<!-- ========================================================= -->
+\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Samar2442&layout=compact&langs_count=10&hide_border=true&theme=tokyonight&card_width=500](https://github-readme-stats.vercel.app/api/top-langs/?username=Samar2442\&layout=compact\&langs_count=10\&hide_border=true\&theme=tokyonight\&card_width=500)"/>
+
+\</div>
+
+---
+
+## `06` — Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Samar2442&bg_color=0D1117&color=67E8F9&line=22D3EE&point=FFFFFF&area=true&area_color=164E63&hide_border=true&custom_title=Contribution%20Timeline](https://github-readme-activity-graph.vercel.app/graph?username=Samar2442\&bg_color=0D1117\&color=67E8F9\&line=22D3EE\&point=FFFFFF\&area=true\&area_color=164E63\&hide_border=true\&custom_title=Contribution%20Timeline)" width="100%"/>
+
+\</div>
+
+---
+
+## `07` — Contribution Snake
+
+\<div align="center">
+
+\<picture>
+\<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Samar2442/Samar2442/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Samar2442/Samar2442/output/github-contribution-grid-snake-dark.svg)"/>
+\<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Samar2442/Samar2442/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Samar2442/Samar2442/output/github-contribution-grid-snake.svg)"/>
+\<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/Samar2442/Samar2442/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Samar2442/Samar2442/output/github-contribution-grid-snake.svg)" width="100%"/>
+\</picture>
+
+\</div>
+
+---
+
+## `08` — Current Focus
+
+\<div align="center">
+
+| Area           | Current Direction                   |
+| :------------- | :---------------------------------- |
+| Full Stack     | Advanced Backend & System Design    |
+| Cybersecurity  | Web & Network Security              |
+| AI/ML          | Intelligent Application Development |
+| Cloud & DevOps | Docker, Kubernetes & Infrastructure |
+| Open Source    | Building & Contributing to Projects |
+
+\</div>
+
+---
+
+## `09` — Let's Connect
+
+\<div align="center">
+
+**Interested in technology, collaboration, open source, and building something meaningful?**
+
+\<br/>
+
+\<a href="[https://linkedin.com/in/samaresh-debnath](https://linkedin.com/in/samaresh-debnath)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge\&logo=linkedin)"/>
+\</a>
+
+\<a href="[https://instagram.com/iam_samaresh_debnath](https://instagram.com/iam_samaresh_debnath)">
+\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)"/>
+\</a>
+
+\<a href="[https://x.com/samaresh72733](https://x.com/samaresh72733)">
+\<img src="[https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge\&logo=x)"/>
+\</a>
+
+\<a href="mailto\:samareshdebnath2442\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Let](https://img.shields.io/badge/Gmail-Let)'s_Talk-EA4335?style=for-the-badge&logo=gmail"/>
+\</a>
+
+\<br/>\<br/>
+
+### "Code with purpose. Think beyond limits. Build for impact."
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=130&color=0:164E63,50:0F172A,100:020617&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=130\&color=0:164E63,50:0F172A,100:020617\&section=footer)" width="100%"/>
+
+\</div>
+
+\<!-- ======================================================= -->
+
+\<!--                    END OF README                        -->
+
+\<!-- ======================================================= -->
