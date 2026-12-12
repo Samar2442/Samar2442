@@ -25,30 +25,10 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Slow Down Snake Animation
-        run: |
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-
-          for file in Path("dist").glob("*.svg"):
-              content = file.read_text()
-
-              # Increase animation duration to slow down movement
-              content = re.sub(
-                  r' dur="(\d+(?:\.\d+)?)s"',
-                  lambda m: f' dur="{float(m.group(1)) * 2}s"',
-                  content
-              )
-
-              file.write_text(content)
-          PY
-
       - name: Push Snake Animation
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: output
           publish_dir: dist
-
-**Important:** This adjusts SVG animation durations when the generated SVG contains explicit `dur` attributes. If the snake uses CSS animation or another timing mechanism, that needs separate adjustment. Also, your original workflow had `publish_dir: distsnake`; the correct directory is `dist`.
+```
